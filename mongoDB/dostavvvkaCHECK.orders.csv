@@ -1,0 +1,4 @@
+_id,clientId,courierId,items[0].name,items[0].quantity,items[0].price,totalPrice,status,pickupAddress,deliveryAddress,createdAt,updatedAt
+68f39bc375eab5e6d48d1c5c,68f39b7375eab5e6d48d1c56,68f39b9975eab5e6d48d1c59,Бургер,2,600,600,pending,"ул. Тверская, 15, Москва","ул. Арбат, 20, Москва",2025-10-18T13:53:07.922Z,2025-10-18T13:53:07.922Z
+68f39bc375eab5e6d48d1c5d,68f39b7375eab5e6d48d1c57,68f39b9975eab5e6d48d1c5a,Суши,3,900,900,pending,"ул. Садовая, 7, Москва","ул. Новая, 12, Москва",2025-10-18T13:53:07.926Z,2025-10-18T13:53:07.926Z
+68f39bc375eab5e6d48d1c5e,68f39b7275eab5e6d48d1c55,68f39b9975eab5e6d48d1c59,Салат,1,300,300,pending,"ул. Ленина, 10, Москва","ул. Пушкина, 15, Москва",2025-10-18T13:53:07.930Z,2025-10-18T13:53:07.930Z

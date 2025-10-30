@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "68f39aeb75eab5e6d48d1c54"
+  },
+  "orderId": {
+    "$oid": "68f39adc75eab5e6d48d1c52"
+  },
+  "amount": 500,
+  "method": "card",
+  "status": "completed",
+  "transactionId": "TX1234567890",
+  "createdAt": {
+    "$date": "2025-10-18T13:49:31.186Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:49:31.186Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39d0e75eab5e6d48d1c65"
+  },
+  "orderId": {
+    "$oid": "68f39bc375eab5e6d48d1c5e"
+  },
+  "amount": 300,
+  "method": "card",
+  "status": "completed",
+  "transactionId": "TX111111",
+  "createdAt": {
+    "$date": "2025-10-18T13:58:38.561Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:58:38.561Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39d0e75eab5e6d48d1c66"
+  },
+  "orderId": {
+    "$oid": "68f39bc375eab5e6d48d1c5c"
+  },
+  "amount": 600,
+  "method": "cash",
+  "status": "pending",
+  "transactionId": "TX222222",
+  "createdAt": {
+    "$date": "2025-10-18T13:58:38.578Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:58:38.578Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39daa75eab5e6d48d1c67"
+  },
+  "orderId": {
+    "$oid": "68f39bc375eab5e6d48d1c5d"
+  },
+  "amount": 900,
+  "method": "card",
+  "status": "pending",
+  "transactionId": "TX444444",
+  "createdAt": {
+    "$date": "2025-10-18T14:01:14.349Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T14:01:14.349Z"
+  }
+}]

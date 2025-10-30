@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "68f39aeb75eab5e6d48d1c53"
+  },
+  "courierId": {
+    "$oid": "68f39ac775eab5e6d48d1c51"
+  },
+  "orderIds": [
+    {
+      "$oid": "68f39adc75eab5e6d48d1c52"
+    }
+  ],
+  "path": [
+    {
+      "lat": 55.7558,
+      "lon": 37.6173
+    }
+  ],
+  "status": "in_progress",
+  "optimized": true,
+  "createdAt": {
+    "$date": "2025-10-18T13:49:31.149Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:49:31.149Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39ccf75eab5e6d48d1c62"
+  },
+  "courierId": {
+    "$oid": "68f39ac775eab5e6d48d1c51"
+  },
+  "orderIds": [
+    {
+      "$oid": "68f39adc75eab5e6d48d1c52"
+    }
+  ],
+  "path": [
+    {
+      "lat": 55.7558,
+      "lon": 37.6173
+    },
+    {
+      "lat": 55.7517,
+      "lon": 37.6189
+    }
+  ],
+  "status": "in_progress",
+  "optimized": true,
+  "createdAt": {
+    "$date": "2025-10-18T13:57:35.657Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:57:35.657Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39cfb75eab5e6d48d1c63"
+  },
+  "courierId": {
+    "$oid": "68f39c6175eab5e6d48d1c61"
+  },
+  "orderIds": [
+    {
+      "$oid": "68f39bc375eab5e6d48d1c5e"
+    }
+  ],
+  "path": [
+    {
+      "lat": 55.7558,
+      "lon": 37.6173
+    },
+    {
+      "lat": 55.7517,
+      "lon": 37.6189
+    }
+  ],
+  "status": "in_progress",
+  "optimized": true,
+  "createdAt": {
+    "$date": "2025-10-18T13:58:19.961Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:58:19.961Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68f39cfb75eab5e6d48d1c64"
+  },
+  "courierId": {
+    "$oid": "68f39bf675eab5e6d48d1c5f"
+  },
+  "orderIds": [
+    {
+      "$oid": "68f39bc375eab5e6d48d1c5c"
+    }
+  ],
+  "path": [
+    {
+      "lat": 55.761,
+      "lon": 37.621
+    },
+    {
+      "lat": 55.764,
+      "lon": 37.625
+    }
+  ],
+  "status": "in_progress",
+  "optimized": true,
+  "createdAt": {
+    "$date": "2025-10-18T13:58:19.969Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T13:58:19.969Z"
+  }
+}]

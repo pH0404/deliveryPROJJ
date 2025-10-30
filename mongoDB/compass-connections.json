@@ -1,0 +1,44 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "314ca483-bdd6-482d-a2cb-26a74cb87b7e",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1760792239406"
+        }
+      },
+      "favorite": {
+        "name": "main"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "a12f04b0-2f21-4af5-bbc2-94a2254bbde2",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1761337091256"
+        }
+      },
+      "favorite": {
+        "name": "dostavka_platform"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}

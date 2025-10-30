@@ -1,0 +1,4 @@
+_id,name,email,phone,vehicle,location.type,location.coordinates[0],location.coordinates[1],status,createdAt,updatedAt
+68f39b9975eab5e6d48d1c5a,Ольга Петрова,olga@example.com,+79004445566,scooter,Point,37.625,55.756,active,2025-10-18T13:52:25.617Z,2025-10-18T13:52:25.617Z
+68f39bf675eab5e6d48d1c5f,Сергей Кузнецов,sergey@example.com,+79009876543,car,Point,37.621,55.753,active,2025-10-18T13:53:58.869Z,2025-10-18T13:53:58.869Z
+68f39c6175eab5e6d48d1c61,Иван Иванов,ivan@example.com,+79001234567,bike,Point,37.6173,55.7558,active,2025-10-18T13:55:45.342Z,2025-10-18T13:55:45.342Z
